@@ -1,0 +1,42 @@
+{
+  "manifestVersion": 2,
+  "id": "make-syntax",
+  "name": "Make",
+  "version": "0.1.0",
+  "description": "Syntax highlighting for GNU Makefiles (Makefile, GNUmakefile, *.mk, *.make, *.mak), with shell highlighting in recipes.",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "syntaxes": [
+      {
+        "id": "makefile",
+        "title": "Makefile",
+        "scopeName": "source.makefile",
+        "path": "syntaxes/grammar.tmLanguage.json",
+        "configuration": "syntaxes/language-configuration.json",
+        "extensions": [
+          ".mk",
+          ".make",
+          ".mak"
+        ],
+        "filenames": [
+          "Makefile",
+          "GNUmakefile"
+        ]
+      },
+      {
+        "id": "make-embedded-shell",
+        "title": "Shell (embedded in Make)",
+        "scopeName": "source.make-embedded-shell",
+        "path": "third_party/vscode-shell/shell-unix-bash.tmLanguage.json"
+      }
+    ]
+  },
+  "license": "MIT",
+  "repository": "https://github.com/karazum/orca-make-syntax",
+  "author": {
+    "name": "Karlo"
+  }
+}
